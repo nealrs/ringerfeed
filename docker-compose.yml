@@ -1,0 +1,20 @@
+services:
+  ringerfeed:
+    build: .
+    image: ringerfeed
+    container_name: ringerfeed
+    ports:
+      - "778:3000"
+    restart: unless-stopped
+    networks:
+      - external
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:3000/health"]
+      interval: 30s
+      timeout: 3s
+      retries: 3
+      start_period: 5s
+
+networks:
+  external:
+    name: external

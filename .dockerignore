@@ -1,0 +1,20 @@
+# Dependency directories
+node_modules
+npm-debug.log
+
+# Version control
+.git
+.gitignore
+
+# Docker files
+Dockerfile
+.dockerignore
+docker-compose.yml
+
+# Development and environment files
+.env
+*.env
+.env.*
+.vscode
+*.log
+README.md

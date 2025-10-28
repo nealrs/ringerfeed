@@ -1,0 +1,14 @@
+{
+  "name": "ringerfeed",
+  "version": "1.0.0",
+  "description": "RSS feed server for The Ringer articles",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-fetch": "^2.7.0",
+    "feed": "^4.2.2"
+  }
+}
